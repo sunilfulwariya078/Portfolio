@@ -1,156 +1,123 @@
 # 🚀 SUNIL FULWARIYA — PERSONAL PORTFOLIO
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Frontend-Developer-173DBB?style=for-the-badge](https://img.shields.io/badge/Frontend-Developer-173DBB?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/BCA-First%20Year-FFB627?style=for-the-badge](https://img.shields.io/badge/BCA-First%20Year-FFB627?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/HTML5-CSS3-orange?style=for-the-badge&logo=html5](https://img.shields.io/badge/HTML5-CSS3-orange?style=for-the-badge\&logo=html5)" />
-\</p>
+### Frontend Developer | BCA First Year | Creative Learner
 
-\<h3 align="center">Turning Creative Ideas Into Digital Experiences ✨\</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/Frontend-Developer-173DBB?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/BCA-First_Year-FFB627?style=for-the-badge" />
+</p>
 
-\<p align="center">
-&#x20; A personal portfolio website showcasing my skills, assignments, creativity and journey in web development.
-\</p>
+**Turning Creative Ideas Into Digital Experiences ✨**
 
-\<p align="center">
-&#x20; \<a href="[https://sunilfulwariya078.github.io/Portfolio/](https://sunilfulwariya078.github.io/Portfolio/)">
-&#x20;   \<img src="[https://img.shields.io/badge/🌐\_EXPLORE_MY_PORTFOLIO-173DBB?style=for-the-badge](https://img.shields.io/badge/🌐_EXPLORE_MY_PORTFOLIO-173DBB?style=for-the-badge)" />
-&#x20; \</a>
-\</p>
+Welcome to my personal portfolio! This website showcases my skills, assignments, creativity and journey in web development.
 
----
-
-## 🌐 Live Website
-
-**Visit My Portfolio:**
-[https://sunilfulwariya078.github.io/Portfolio/](https://sunilfulwariya078.github.io/Portfolio/)
-
----
-
-## 📸 Website Preview
-
-\<p align="center">
-&#x20; \<img src="assets/portfolio-preview\.webp" width="100%" alt="Sunil Fulwariya Portfolio Website Preview" />
-\</p>
+[🌐 VISIT MY PORTFOLIO](https://sunilfulwariya078.github.io/Portfolio/)
 
 ---
 
 ## 👨‍💻 About Me
 
-Hi! I'm **Sunil Fulwariya**, a BCA first-year student at **Dezyne École College, Ajmer**, with an interest in frontend web development.
+Hi! I'm **Sunil Fulwariya**, a BCA first-year student at Dezyne École College, Ajmer.
 
-I enjoy designing and developing websites using HTML and CSS. My focus is on creating clean layouts, attractive interfaces, responsive designs and engaging user experiences.
+I'm passionate about frontend development and enjoy creating modern, attractive and responsive websites using HTML5 and CSS3.
 
-This portfolio represents my learning journey, practical assignments and creativity in web development.
-
----
-
-## ✨ Portfolio Sections
-
-| Section        | Description                            |
-| :------------- | :------------------------------------- |
-| 🏠 Home        | Personal introduction and welcome      |
-| 👨‍🎓 About    | My background and learning journey     |
-| 💻 Skills      | Technical skills and knowledge         |
-| 📚 Assignments | College assignments and practical work |
-| 📩 Contact     | Connect and get in touch               |
+My goal is to improve my development skills by building creative and practical web projects.
 
 ---
 
-## ⚡ Special Features
+## 🌐 Live Website
 
-- Modern blue and yellow color combination.
-- Clean and professional UI design.
+[![Portfolio](https://img.shields.io/badge/OPEN_PORTFOLIO-Visit_Website-173DBB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sunilfulwariya078.github.io/Portfolio/)
+
+---
+
+## ✨ Website Sections
+
+| Section | Description |
+|---|---|
+| 🏠 Home | Personal introduction |
+| 👨‍🎓 About | My background and journey |
+| 💻 Skills | Technical skills |
+| 📚 Assignments | College assignments |
+| 📩 Contact | Get in touch with me |
+
+---
+
+## ⚡ Key Features
+
+- Modern blue and yellow color theme.
 - Responsive website layout.
-- Developer-themed hero illustration.
-- HTML5 and CSS3 technology highlights.
 - Attractive navigation menu.
+- Developer-themed hero illustration.
+- HTML5 and CSS3 highlights.
+- Smooth CSS animations.
+- Interactive hover effects.
 - Assignment showcase.
-- Social media and contact links.
-- Smooth CSS animations and transitions.
-- Mobile-friendly interface.
+- Social media connectivity.
+- Mobile-friendly design.
 
 ---
 
-## 🛠️ Technologies Used
+## 🛠️ Technologies & Tools
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,vscode,github](https://skillicons.dev/icons?i=html,css,vscode,github)" />
-\</p>
-
-| Technology    | Usage                  |
-| ------------- | ---------------------- |
-| HTML5         | Website structure      |
-| CSS3          | Styling and animations |
-| Flexbox       | Layout management      |
-| CSS Grid      | Responsive layouts     |
-| Media Queries | Mobile responsiveness  |
-| GitHub Pages  | Website hosting        |
-| VS Code       | Code development       |
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ---
 
 ## 🎨 Design Identity
 
-| Element       | Theme                            |
-| ------------- | -------------------------------- |
-| Primary Color | Royal Blue                       |
-| Accent Color  | Yellow                           |
-| Background    | Light Blue / White               |
-| Typography    | Modern and Bold                  |
-| Design Style  | Minimal, Creative & Professional |
+| Element | Color |
+|---|---|
+| Primary | Royal Blue |
+| Accent | Yellow |
+| Background | Light Blue / White |
+| Style | Modern & Professional |
 
 ---
 
-## 📂 Project Structure
+## 🚀 My Projects
 
-```text
-Portfolio/
-│
-├── index.html
-├── style.css
-│
-├── assets/
-│   └── portfolio-preview.webp
-│
-└── README.md
-```
+**1. Personal Portfolio**
 
-*Update the structure according to your actual project folders.*
+My personal website showcasing my skills and web development journey.
 
----
+**2. Shri Ganpati Fashion**
 
-## 🚀 Run Locally
+A fashion website showcasing clothing collections and brand information.
 
-1. Clone this repository.
-2. Open the folder in Visual Studio Code.
-3. Open `index.html` in your browser.
-4. Explore the portfolio.
+**3. My Assignments**
+
+A website presenting my college assignments and programming work.
 
 ---
 
 ## 📚 What I Learned
 
-- Building websites using HTML5 and CSS3.
-- Creating responsive layouts.
-- Working with Flexbox and CSS Grid.
-- Using CSS animations and transitions.
-- Designing attractive user interfaces.
-- Managing projects with GitHub.
-- Publishing websites using GitHub Pages.
+- HTML5 website structure.
+- CSS3 styling and animations.
+- Responsive web design.
+- Flexbox and CSS Grid.
+- CSS transitions and hover effects.
+- GitHub repository management.
+- Website hosting using GitHub Pages.
 
 ---
 
-## 🤝 Let's Connect
+## 🤝 Connect With Me
 
-\<p align="center">   \<a href="[https://github.com/sunilfulwariya078](https://github.com/sunilfulwariya078)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/sunil-fulwariya](https://www.linkedin.com/in/sunil-fulwariya)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://sunilfulwariya078.github.io/Portfolio/](https://sunilfulwariya078.github.io/Portfolio/)">     \<img src="[https://img.shields.io/badge/Portfolio-173DBB?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-173DBB?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />   \</a> \</p>
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/sunilfulwariya078)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/sunil-fulwariya)
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-173DBB?style=for-the-badge&logo=googlechrome)](https://sunilfulwariya078.github.io/Portfolio/)
 
 ---
 
-\<h3 align="center">💙 Keep Learning. Keep Creating. Keep Growing.\</h3>
+### 💙 Keep Learning. Keep Creating. Keep Growing.
 
-\<p align="center">
-&#x20; \<b>Designed & Developed by Sunil Fulwariya\</b>
-&#x20; \<br/>
-&#x20; © 2026 | Personal Portfolio Website
-\</p>
+**Designed & Developed by Sunil Fulwariya**
+
+© 2026 Sunil Fulwariya | Personal Portfolio
